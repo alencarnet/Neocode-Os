@@ -1,0 +1,8 @@
+{
+  "name": "NeoCode OS - Sistema Interno",
+  "description": "Sistema de gestão interna da NeoCode com Kanban, Agenda e Logs de operação para os sócios Alencar, Illan e Felipe.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

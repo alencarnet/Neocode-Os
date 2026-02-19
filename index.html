@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeoCode OS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <script src="https://apis.google.com/js/api.js"></script>
+    <script src="https://accounts.google.com/gsi/client"></script>
+    <style>
+      :root {
+        --bg-primary: #020617;
+        --bg-secondary: #0f172a;
+        --surface: #1e293b;
+        --border-color: rgba(30, 41, 59, 0.5);
+        --text-primary: #f8fafc;
+        --text-secondary: #94a3b8;
+        --accent-blue: #3b82f6;
+        --card-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+      }
+      
+      .light-mode {
+        --bg-primary: #f1f5f9;
+        --bg-secondary: #ffffff;
+        --surface: #e2e8f0;
+        --border-color: rgba(203, 213, 225, 0.8);
+        --text-primary: #0f172a;
+        --text-secondary: #475569;
+        --accent-blue: #2563eb;
+        --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+      }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--bg-primary);
+        color: var(--text-primary);
+        transition: background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), color 0.4s ease;
+      }
+
+      /* Melhorias automáticas para classes Tailwind no Light Mode */
+      .light-mode .bg-slate-900 { background-color: var(--bg-secondary) !important; }
+      .light-mode .bg-slate-950 { background-color: #f8fafc !important; }
+      .light-mode .bg-slate-900\/40 { background-color: rgba(255, 255, 255, 0.5) !important; }
+      .light-mode .text-white { color: var(--text-primary) !important; }
+      .light-mode .text-slate-500 { color: #64748b !important; }
+      .light-mode .text-slate-400 { color: #475569 !important; }
+      .light-mode .border-slate-800 { border-color: var(--border-color) !important; }
+      .light-mode .border-slate-800\/40 { border-color: rgba(203, 213, 225, 0.4) !important; }
+      .light-mode .shadow-2xl { shadow: var(--card-shadow) !important; }
+
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--bg-secondary);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--surface);
+        border-radius: 10px;
+      }
+      .online-pulse {
+        animation: pulse 2s infinite;
+      }
+      @keyframes pulse {
+        0% { opacity: 1; }
+        50% { opacity: 0.5; }
+        100% { opacity: 1; }
+      }
+      
+      /* Efeito de vidro para light mode */
+      .light-mode .backdrop-blur-xl {
+        background-color: rgba(255, 255, 255, 0.7) !important;
+        backdrop-filter: blur(20px);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "recharts": "https://esm.sh/recharts@^3.7.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
